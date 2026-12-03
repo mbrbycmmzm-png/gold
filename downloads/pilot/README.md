@@ -12,3 +12,7 @@
 | 6 | cut6.png | 4b041923-6318-4b3e-8b51-9936ff532517 | 5s | The dog tag and ID card slowly slide out of the coat pocket onto the floor, metallic clink, slow push-in, tense silence. |
 
 캐릭터 기준: 남주 도윤 `878bcd5a-56c7-43ad-bb3d-49e45ad7eb52` / 여주 서연 `cc43331a-515f-4ada-90bf-816acb5e723a`
+
+## 무료 버전 (pilot.mp4, 59초)
+`bash build.sh`로 다시 만들 수 있어. 키프레임에 줌·패닝을 넣고 자막과 합성 효과음(바람, 사이렌, 포격음)을 깔았어.
+대사 음성 `line_seoyeon.mp3`, `line_doyun.mp3`를 이 폴더에 넣고 다시 실행하면 서연 15초, 도윤 31초 위치에 자동으로 들어가.
